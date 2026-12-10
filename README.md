@@ -94,6 +94,7 @@ Example:
 
 - Distance from BMCU to the end of the AMS splitter: approximately 9.0 cm
 - A 9.5 cm retraction variant is available for AMS_AUTO and AMS_A / AMS_B / AMS_C / AMS_D
+- Retraction variants from 9.5 cm up to 140 cm are available
 - Choose the retraction length that matches your setup
 
 When calculating your own retraction length:

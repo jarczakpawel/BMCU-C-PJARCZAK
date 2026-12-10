@@ -22,11 +22,13 @@ AMS_A / AMS_B / AMS_C / AMS_D - legacy
 - Each BMCU must use a different slot: AMS_A, AMS_B, AMS_C or AMS_D.
 
 Retraction length in filenames
-- Every AMS variant supports all available retraction lengths, including 9.5 cm.
+- Every AMS variant supports all available retraction lengths, from 9.5 cm up to 140 cm.
 - ams_auto_0.095f.bin -> 0.095 m = 9.5 cm
 - ams_a_0.095f.bin -> 0.095 m = 9.5 cm
 - ams_auto_0.50f.bin -> 0.50 m = 50 cm
 - ams_a_0.50f.bin -> 0.50 m = 50 cm
+- ams_auto_1.40f.bin -> 1.40 m = 140 cm
+- ams_a_1.40f.bin -> 1.40 m = 140 cm
 
 Measure the required retraction from the end of the AMS splitter and add a small safety margin so the filament fully clears the splitter.
 
