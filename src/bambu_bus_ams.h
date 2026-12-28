@@ -28,5 +28,6 @@ void bambubus_heartbeat_seen_fast(void);
 extern bambubus_package_type bambubus_run();
 uint8_t bambubus_ams_num(void);
 uint8_t bambubus_local_ams_index(void);
+bool bambubus_take_service_seen(void); // only with BMCU_AUTO_RECONNECT
 bool bambubus_registered(void);
 bool bambubus_arrange_wait(void);
