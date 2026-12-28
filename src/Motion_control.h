@@ -43,3 +43,8 @@ extern bool    filament_channel_inserted[4];
 #endif
 
 bool Motion_control_filament_present(uint8_t ch);
+
+// Only with BMCU_AUTO_RECONNECT
+bool Motion_control_printer_use(void);
+bool Motion_control_is_busy(void);
+bool Motion_control_restart_safe(void);
